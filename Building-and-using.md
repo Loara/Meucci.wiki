@@ -13,3 +13,5 @@ where *sources* are list of source files, that must have `.x` extension on all s
 * `-p` Don't compile, only generate header files;
 * `-a` Generate assembly files without assemble them;
 * `-c` Stop execution before linking object files.
+
+🔴 N. b. Currently this compile works only on Linux systems and require `nasm` assembler and `ld` linker to work properly. 🔴  
