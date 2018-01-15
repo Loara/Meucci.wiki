@@ -6,7 +6,7 @@ Every operation, function or type has to be contained in some module, and in eve
     ...
     }
 
-## Modules importing
+## Importing modules
 Any module can import functionalities (functions, operations, types, ...) from other modules, simply importing them. In order to import modules it's necessary to have, other than libraries containing codes, its *importation file* (ending with .in or .tin) generated during compilation. These files have to be in a well-known place by compiler.
 
 It uses `depends` keyword to tell compiler which modules import, separated by commas.
