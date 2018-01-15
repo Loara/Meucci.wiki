@@ -9,7 +9,6 @@
   * [Control statements](Control-statements)
 * Modules
   * [Module creation](Module-creation)
-  * [Importing modules](Importing-modules)
   * [External variables and initializer](External-variables-and-inizializer)
 * Functions and operations
   * [Declaration](Declaration)
