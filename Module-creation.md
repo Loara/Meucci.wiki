@@ -20,3 +20,25 @@ It uses `depends` keyword to tell compiler which modules import, separated by co
 
 All modules importing Mod2 will import also B and Mod3 modules, but not A and C.
 
+In order to understand public dependency the following lines
+
+    modulo A
+    modulo B
+    modulo C
+    modulo D depends A, public B, public C
+    modulo E depends D, public C
+    modulo F depends E
+    modulo G depends public D
+    modulo H depends G
+
+are respectively equivalent to
+
+    modulo A
+    modulo B
+    modulo C
+    modulo D depends A, public B, public C
+    modulo E depends D, B, public C
+    modulo F depends E, C
+    modulo G depends public D, public B, public C
+    modulo H depends G, D, B, C
+
