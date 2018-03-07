@@ -36,7 +36,7 @@ constructor IntArray initIntArray(int len){
 You use square brackets also to access that field:
 
 ```
-IntArray array = :new IntArray(5);
+IntArray array = :new initIntArray(5);
 array.elem[3] = -34;
 int v = array.elem[2 + 1]; // v == -34
 ```
