@@ -7,7 +7,7 @@ Fraction var = null;
 pt pointer = null;
 ```
 
-But if you want to create a valid object Meucci provides some pseudo-operations you can use  in order to create and use objects:
+But if you want to create a valid object Meucci provides some pseudo-operations you can use in order to create and use objects:
 
  * `:stack` allocates object in your stack. This allocation method is very fast, but the object will be automatically destroy when program leaves block where it's been created;
 
@@ -15,12 +15,4 @@ But if you want to create a valid object Meucci provides some pseudo-operations 
 
  * `:static` statically allocates object. It's as fast as :stack, but like `:new` it won't be destroyed when out of creation block. Object is created *once*, even if you put it into a cycle or a function called more times. You *mustn't* try to destroy it, or program could crash at any time. It's often used in modules initializers.
 
-Examples:
-
-```
-Fraction f = :stack Fraction();
-Ref g = :new Ref();
-Fraction h = :static Fraction();
-...
-:destroy g;
-```
+In order to allocate object you should follow one of these pseudo instructions to a **constructor calling** (see [Constructors](Constructors) page for more information about constructors) instead of type name like C++ or Java.
