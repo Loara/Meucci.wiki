@@ -18,7 +18,7 @@
   * [Types creation](Types-creation)
   * [Allocation of reference variables](Allocation)
   * [Constructors and destructors](Constructors)
-  * [Memorization modifiers and explicit types](Memorization-modifiers)
+  * [ghost modifier and explicit types](ghost-modifier-and-explicit-types)
   * [Parameters](Parameters)
   * [Access modifiers](Access-modifiers)
   * [Packed fields](Packed-fields)
