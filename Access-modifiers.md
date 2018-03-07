@@ -9,26 +9,26 @@ So our IntArray type becomes:
 ```
 type IntArray{
  read int len;
- shadow pt pointer;//Points to data
+ shadow pt pointer;//Punta alla memoria dell'array
  ghost int elem[int]{
   int get(int index){
    if((index >=0) && (index < len)){
-    'ritorna elemento'
+    'returns element'
    }
    else
     return 0;
   }
   void set(int val, int index){
    if((index >=0) && (index < len)){
-    'setta elemento a val'
+    'sets element to var'
    }
   }
- };
- init(int len){
-  'allocates space'
  };
  end(){
   'frees space'
  };
+}
+constructor IntArray initIntArray(int len){
+ 'allocates space'
 }
 ```
