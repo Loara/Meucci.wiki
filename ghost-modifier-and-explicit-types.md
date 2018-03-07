@@ -46,4 +46,4 @@ type explicit Struct{
 
 In explicit types if you use other access modifiers compiler generates an error.
  
-However explicit types can extend or be extended by only explicit types (see [inheritance](Inheritance) section for more informations) and they **can't have any destructor***.
+However explicit types can extend or be extended by only explicit types (see [inheritance](Inheritance) section for more informations) and they **can't have any destructor**.
