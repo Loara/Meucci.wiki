@@ -2,7 +2,7 @@ There are also functions of template, or rather functions defined by compiler ac
 
  * `SIZEOF` Accepts a type template and returns dimension of memory allocated for a variable;
 
- * `DIMENSION` Accepts a reference type template and returns dimension of that object (allocated with `:new`, `:stack`, ...);
+ * `DIMENSION` Accepts a reference type template and returns dimension of that object (space allocated with `:new`, `:stack`, ...);
 
  * `SUM` Adds two or more number parameters;
 
