@@ -26,5 +26,5 @@
 * Templates
   * [Template parameters](Template-parameters)
   * [Template functions](Template-functions)
-  * [Arrays](Arrays and gpacked fields)
+  * [Arrays and gpacked fields](Arrays)
   
